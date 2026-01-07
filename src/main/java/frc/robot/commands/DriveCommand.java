@@ -39,7 +39,7 @@ public class DriveCommand extends Command {
         switch (driveMode) {
             case ARCADE:
                 // Arcade drive uses one stick for both speed and turning
-                driveSubsystem.arcadeDrive(leftRotation, leftSpeed);
+                driveSubsystem.arcadeDrive(leftSpeed, leftRotation);
                 break;
 
             case TANK:

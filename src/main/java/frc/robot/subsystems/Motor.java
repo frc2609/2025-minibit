@@ -13,7 +13,7 @@ public class Motor extends SubsystemBase{
     }
 
     public void runMotor(){
-        driveMotor.set(.3);
+        driveMotor.set(-1);
     }
 
     public void stopMotor() {
